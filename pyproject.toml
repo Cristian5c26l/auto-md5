@@ -1,0 +1,21 @@
+[project]
+name = "01-validar-md5"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Cristian Hernández", email = "cristianhernandezresendiz@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "pillow>=13.0.0",
+    "pyinstaller>=6.22.3",
+    "rich>=15.0.0",
+]
+
+[project.scripts]
+01-validar-md5 = "01_validar_md5:main"
+
+[build-system]
+requires = ["uv_build>=0.12.9,<0.13.0"]
+build-backend = "uv_build"

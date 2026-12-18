@@ -1,0 +1,7 @@
+*.zip
+*.txt
+*.png
+*.csv
+*.spec
+dist/
+build/
