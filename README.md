@@ -25,7 +25,7 @@ uv validar_MD5.py
 
 ## Construcción
 
-Para generar el equivalente de esta aplicación en archivo .ext:
+Para generar el equivalente de esta aplicación en su ejecutable .exe:
 
 ```bash
 uv run --with pyinstaller --with rich --with pillow pyinstaller --onefile --console --name validar_MD5 validar_MD5.py
